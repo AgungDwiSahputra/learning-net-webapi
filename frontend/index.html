@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Data Toko</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Maintenance Data Toko</h1>
+    <section class="form-section">
+        <h2 id="form-title">Tambah Toko</h2>
+        <form id="store-form">
+            <input type="hidden" id="store-id" />
+            <div class="form-group">
+                <label for="namaToko">Nama Toko:</label>
+                <input type="text" id="namaToko" required />
+            </div>
+            <div class="form-group">
+                <label for="alamatToko">Alamat Toko:</label>
+                <input type="text" id="alamatToko" required />
+            </div>
+            <div class="form-group">
+                <label for="keterangan">Keterangan:</label>
+                <input type="text" id="keterangan" />
+            </div>
+            <div class="form-group">
+                <label for="latitude">Latitude:</label>
+                <input type="number" step="any" id="latitude" required />
+            </div>
+            <div class="form-group">
+                <label for="longitude">Longitude:</label>
+                <input type="number" step="any" id="longitude" required />
+            </div>
+            <div class="form-actions">
+                <button type="submit" id="submitBtn">Simpan</button>
+                <button type="button" id="cancelBtn" class="secondary" hidden>Batal</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="filter-section">
+        <h2>Daftar Toko</h2>
+        <label for="filterInput">Filter (Nama/Alamat):</label>
+        <input type="text" id="filterInput" placeholder="Cari toko..." />
+    </section>
+
+    <table id="storesTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nama Toko</th>
+                <th>Alamat</th>
+                <th>Keterangan</th>
+                <th>Latitude</th>
+                <th>Longitude</th>
+                <th>Created</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Rows will be added here dynamically -->
+        </tbody>
+    </table>
+
+    <section class="map-section">
+        <h2>Peta Toko</h2>
+        <div id="map" style="height: 400px;"></div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js" type="module"></script>
+</body>
+</html>
