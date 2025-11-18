@@ -8,7 +8,7 @@ Aplikasi manajemen data toko yang terintegrasi dengan lokasi geografis. Aplikasi
 - **Lokasi Geografis**: Setiap toko memiliki koordinat latitude dan longitude yang ditampilkan pada peta interaktif.
 - **Filter Data**: Cari toko berdasarkan nama atau alamat.
 - **API RESTful**: Backend menyediakan API untuk integrasi dengan aplikasi lain.
-- **Dokumentasi API**: Swagger UI untuk eksplorasi endpoint API.
+- **Dokumentasi API**: Swagger UI untuk eksplorasi endpoint API. (On Development)
 
 ## Teknologi yang Digunakan
 
